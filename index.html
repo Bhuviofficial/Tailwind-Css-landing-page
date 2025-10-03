@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tailwind Css landingpage</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+      @theme {
+        --font-Righteous: "Righteous", sans-serif;
+        --font-Saira: "Saira", sans-serif;
+        --font-Rowdies: "Rowdies", sans-serif;
+        --color-login-gray:#4A4A4A;
+        --color-signup-darkblue-purple: #083f9b #7f56d9;
+        --color-coaching-blue: #0e38cd;
+        --color-bg-darknavyblue: #04016c,#4a16bd;
+        --color-text--white: #ffffff;
+        --color-course-lightblue: #4883ff;
+      }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Righteous&family=Rowdies:wght@300;400;700&family=Saira:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="font-Righteous">
+    <!--header/navigation part-->
+    <header>
+      <nav class="container flex items-center py-2 mt-4 sm:mt-12">
+        <div class="py-1">
+          <img src="assets/Askmeidentity 2.svg" alt="logo" />
+        </div>
+        <ul class="sm:flex flex-1 justify-center items-center gap-12 text-md">
+          <li class="cursor-pointer">Home</li>
+          <li class="cursor-pointer">About</li>
+          <li class="cursor-pointer">Course</li>
+          <li class="cursor-pointer">Course</li>
+          <li class="cursor-pointer">Contact</li>
+          <img src="assets/header right serach bars.png" alt="search bar" />
+          <button type="button" class="text-login-gray font-Saira underline" >Login</button>
+          <button type="button" class="bg-gradient-to-r from-[#083f9b] to-[#7f56d9] text-white px-6 py-3 rounded-lg font-Saira">Signup</button>
+        </ul>
+      </nav>
+    </header>
+  </body>
+</html>
